@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ModernShop</title>
+<link rel="stylesheet" href="e-commerce.css">
+<script src="e-commerce.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+<div class="logo">🛒 ModernShop</div>
+
+<input
+id="search"
+class="search"
+placeholder="Search products..."
+onkeyup="searchProducts()">
+
+<div>
+❤️ <span id="wishCount">0</span>
+</div>
+</header>
+
+<section class="hero">
+<h1>Next Generation Shopping</h1>
+<p>Fast • Beautiful • Modern</p>
+</section>
+
+<div class="container">
+
+<div class="filters">
+<button class="filter-btn" onclick="filterCategory('all')">All</button>
+<button class="filter-btn" onclick="filterCategory('Electronics')">Electronics</button>
+<button class="filter-btn" onclick="filterCategory('Fashion')">Fashion</button>
+<button class="filter-btn" onclick="filterCategory('Accessories')">Accessories</button>
+</div>
+
+<div id="products" class="products"></div>
+
+</div>
+
+<div class="cart" onclick="toggleCart()">
+🛒 Cart ₹<span id="total">0</span>
+</div>
+
+<div class="drawer" id="drawer">
+<h2>Your Cart</h2>
+
+<div id="cartItems"></div>
+
+<h3>Total ₹<span id="cartTotal">0</span></h3>
+
+<button
+style="width:100%;margin-top:10px;background:#10b981;color:white"
+onclick="checkout()">
+Checkout
+</button>
+</div>
+
+<div class="modal" id="modal">
+<div class="modal-content">
+<div id="modalContent"></div>
+<button onclick="closeModal()">Close</button>
+</div>
+</div>
+</body>
+</html>
